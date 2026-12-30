@@ -1,0 +1,233 @@
+{
+  "goals": {
+    "kcal": 2200,
+    "protein": 150,
+    "carbs": 245,
+    "fat": 62,
+    "fiber": 30,
+    "waterMl": 2250,
+    "sugarG": 36,
+    "caffeineMg": 300,
+    "calciumMg": 1000,
+    "sleepMin": 480
+  },
+  "vitals": {
+    "activeEnergyKcal": 410,
+    "waterMl": 1750,
+    "sugarG": 28,
+    "caffeineMg": 140,
+    "calciumMg": 820,
+    "sleepMinutes": 465,
+    "sleepLabel": "7h 45m",
+    "sleepSegments": {
+      "deepPct": 24,
+      "lightPct": 22,
+      "remPct": 51
+    }
+  },
+  "meals": [
+    {
+      "id": 1,
+      "category": "Breakfast",
+      "time": "8:15 AM",
+      "title": "Greek yogurt bowl with berries & almonds",
+      "kcal": 420,
+      "p": 32,
+      "c": 46,
+      "f": 12,
+      "fiber": 7,
+      "icon": "egg_alt"
+    },
+    {
+      "id": 2,
+      "category": "Lunch",
+      "time": "12:45 PM",
+      "title": "Grilled salmon quinoa bowl with avocado",
+      "kcal": 640,
+      "p": 46,
+      "c": 58,
+      "f": 24,
+      "fiber": 9,
+      "icon": "rice_bowl"
+    },
+    {
+      "id": 3,
+      "category": "Snack",
+      "time": "3:30 PM",
+      "title": "Honeycrisp apple slices & almond butter",
+      "kcal": 210,
+      "p": 6,
+      "c": 26,
+      "f": 10,
+      "fiber": 4,
+      "icon": "nutrition"
+    },
+    {
+      "id": 4,
+      "category": "Dinner",
+      "time": "7:10 PM",
+      "title": "Herb-roasted chicken, sweet potato & greens",
+      "kcal": 550,
+      "p": 45,
+      "c": 68,
+      "f": 8,
+      "fiber": 6,
+      "icon": "dinner_dining"
+    }
+  ],
+  "dayLog": [
+    {
+      "id": 101,
+      "category": "Supplements",
+      "title": "Magnesium glycinate & Omega-3",
+      "detail": "Supplements",
+      "time": "8:00 PM",
+      "icon": "medication",
+      "completed": false
+    },
+    {
+      "id": 102,
+      "category": "Meals",
+      "title": "Herb-roasted chicken, sweet potato & greens",
+      "detail": "Dinner · Meals",
+      "time": "7:10 PM",
+      "icon": "dinner_dining",
+      "completed": false
+    },
+    {
+      "id": 103,
+      "category": "Water",
+      "title": "Drink 500 ml hydration target",
+      "detail": "Water reminder",
+      "time": "6:30 PM",
+      "icon": "water_drop",
+      "completed": false
+    },
+    {
+      "id": 104,
+      "category": "Sleep",
+      "title": "Wind-down & screen curfew",
+      "detail": "Sleep reminder",
+      "time": "10:15 PM",
+      "icon": "bedtime",
+      "completed": false
+    },
+    {
+      "id": 201,
+      "category": "Supplements",
+      "title": "Morning Vitamin D3 & B-Complex",
+      "detail": "Supplements",
+      "time": "8:00 AM",
+      "icon": "medication",
+      "completed": true
+    },
+    {
+      "id": 202,
+      "category": "Meals",
+      "title": "Breakfast & Lunch logged on schedule",
+      "detail": "Meals",
+      "time": "12:45 PM",
+      "icon": "restaurant",
+      "completed": true
+    },
+    {
+      "id": 203,
+      "category": "Water",
+      "title": "Morning & afternoon hydration (1,500 ml)",
+      "detail": "Water reminder",
+      "time": "3:00 PM",
+      "icon": "water_drop",
+      "completed": true
+    },
+    {
+      "id": 204,
+      "category": "Sleep",
+      "title": "Logged 7h 45m restful sleep",
+      "detail": "Sleep reminder",
+      "time": "7:00 AM",
+      "icon": "bedtime",
+      "completed": true
+    }
+  ],
+  "trainingMetrics": [
+    {
+      "id": "steps",
+      "title": "Steps",
+      "subtitle": "Distance 6.1 km",
+      "value": "8,420",
+      "unit": "steps",
+      "icon": "directions_walk",
+      "iconBg": "bg-light-secondary-tint",
+      "iconColor": "text-light-secondary",
+      "valueColor": "text-light-on-surface"
+    },
+    {
+      "id": "active-energy",
+      "title": "Active Energy",
+      "subtitle": "42 min active movement",
+      "value": "410",
+      "unit": "kcal",
+      "icon": "local_fire_department",
+      "iconBg": "bg-light-primary-tint",
+      "iconColor": "text-light-primary",
+      "valueColor": "text-light-on-surface"
+    },
+    {
+      "id": "heart-rate",
+      "title": "Heart Rate",
+      "subtitle": "Resting 62 bpm · Peak 142 bpm",
+      "value": "74",
+      "unit": "bpm",
+      "icon": "monitor_heart",
+      "iconBg": "bg-light-primary-tint",
+      "iconColor": "text-light-primary",
+      "valueColor": "text-light-primary"
+    }
+  ],
+  "navSections": [
+    { "id": "summary", "label": "Summary", "path": "/", "active": true },
+    { "id": "nutrition", "label": "Nutrition", "path": "/nutrition", "active": false },
+    { "id": "consumption", "label": "Consumption", "path": "/consumption", "active": false },
+    { "id": "planner", "label": "Planner", "path": "/planner", "active": false },
+    { "id": "focus-groups", "label": "Focus Groups", "path": "/focus-groups", "active": false },
+    { "id": "projects", "label": "Projects", "path": "/projects", "active": false }
+  ],
+  "footerLinkGroups": [
+    {
+      "heading": "Reports & Breakdowns",
+      "items": [
+        { "label": "Caloric Breakdown", "hasArrow": true },
+        { "label": "Macro Targets", "hasArrow": true },
+        { "label": "Micronutrient Report", "hasArrow": true },
+        { "label": "Training Report", "hasArrow": true }
+      ]
+    },
+    {
+      "heading": "Daily Trackers",
+      "items": [
+        { "label": "Water & Hydration" },
+        { "label": "Caffeine & Sugar" },
+        { "label": "Sleep & Recovery" },
+        { "label": "Supplement Schedule" }
+      ]
+    },
+    {
+      "heading": "jeevn-board Spaces",
+      "items": [
+        { "label": "Meal Planner" },
+        { "label": "Focus Groups" },
+        { "label": "Confession Box" },
+        { "label": "Projects" }
+      ]
+    },
+    {
+      "heading": "Settings & Sync",
+      "items": [
+        { "label": "Goal Calibration" },
+        { "label": "Wearable & Health Sync" },
+        { "label": "Units & Preferences" },
+        { "label": "Privacy & Data" }
+      ]
+    }
+  ]
+}
