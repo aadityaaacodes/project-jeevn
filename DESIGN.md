@@ -307,5 +307,5 @@ Canonical HTML sticker sheets live in the Stitch project under `components/`:
 - **Typography** → `@components/typography.html` — `typography-display`, `typography-body`, `typography-label`
 
 ### React Frontend Implementation (`jeevn-board/frontend/src/components/`)
-- **Layout:** `layout/Layout.jsx`, `layout/Header.jsx`, `layout/Footer.jsx`
-- **Summary:** `summary/CalorieCard.jsx`, `summary/MacronutrientsCard.jsx`, `summary/DayLogCard.jsx`, `summary/TrainingCard.jsx`, `summary/VitalsRow.jsx`, `summary/ProgressRing.jsx`, `summary/LogMealModal.jsx`
+- **Layout:** `layout/Layout.tsx`, `layout/Header.tsx`, `layout/Footer.tsx`
+- **Summary:** `summary/CalorieCard.tsx`, `summary/MacronutrientsCard.tsx`, `summary/DayLogCard.tsx`, `summary/TrainingCard.tsx`, `summary/VitalsRow.tsx`, `summary/ProgressRing.tsx`, `summary/LogMealModal.tsx`
