@@ -1,6 +1,11 @@
-import ProgressRing from './ProgressRing.jsx';
+import type { DailyGoals } from '../../types/nutrition';
+import ProgressRing from './ProgressRing';
 
-function ReportButton({ label }) {
+interface ReportButtonProps {
+  label: string;
+}
+
+function ReportButton({ label }: ReportButtonProps) {
   return (
     <button
       type="button"
@@ -16,13 +21,21 @@ function ReportButton({ label }) {
   );
 }
 
+interface VitalsRowProps {
+  waterMl: number;
+  caffeineMg: number;
+  goals: DailyGoals;
+  onAddWater: () => void;
+  onAddCaffeine: () => void;
+}
+
 export default function VitalsRow({
   waterMl,
   caffeineMg,
   goals,
   onAddWater,
   onAddCaffeine,
-}) {
+}: VitalsRowProps) {
   return (
     <section
       aria-label="Daily Vitals and Intake"

@@ -1,4 +1,4 @@
-import { TRAINING_METRICS } from '../../data/summaryData.js';
+import { TRAINING_METRICS } from '../../data/summaryData';
 
 export default function TrainingCard() {
   return (

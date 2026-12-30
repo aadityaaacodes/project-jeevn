@@ -1,23 +1,34 @@
-import { useState } from 'react';
+import { useState, type FormEvent } from 'react';
+import type { MealCategory, MealEntry } from '../../types/nutrition';
 
-const ICON_MAP = {
+const ICON_MAP: Record<MealCategory, string> = {
   Breakfast: 'egg_alt',
   Lunch: 'rice_bowl',
   Dinner: 'dinner_dining',
   Snack: 'nutrition',
 };
 
-export default function LogMealModal({ open, onClose, onAddMeal }) {
-  const [title, setTitle] = useState('');
-  const [category, setCategory] = useState('Snack');
-  const [kcal, setKcal] = useState('280');
-  const [protein, setProtein] = useState('18');
-  const [carbs, setCarbs] = useState('28');
-  const [fat, setFat] = useState('9');
+interface LogMealModalProps {
+  open: boolean;
+  onClose: () => void;
+  onAddMeal: (meal: MealEntry) => void;
+}
+
+export default function LogMealModal({
+  open,
+  onClose,
+  onAddMeal,
+}: LogMealModalProps) {
+  const [title, setTitle] = useState<string>('');
+  const [category, setCategory] = useState<MealCategory>('Snack');
+  const [kcal, setKcal] = useState<string>('280');
+  const [protein, setProtein] = useState<string>('18');
+  const [carbs, setCarbs] = useState<string>('28');
+  const [fat, setFat] = useState<string>('9');
 
   if (!open) return null;
 
-  const handleSubmit = (event) => {
+  const handleSubmit = (event: FormEvent<HTMLFormElement>): void => {
     event.preventDefault();
     const trimmed = title.trim();
     if (!trimmed) return;
@@ -32,7 +43,7 @@ export default function LogMealModal({ open, onClose, onAddMeal }) {
       c: Number(carbs) || 0,
       f: Number(fat) || 0,
       fiber: 0,
-      icon: ICON_MAP[category] || 'restaurant',
+      icon: ICON_MAP[category],
     });
 
     setTitle('');
@@ -92,7 +103,7 @@ export default function LogMealModal({ open, onClose, onAddMeal }) {
               <select
                 id="meal-category-input"
                 value={category}
-                onChange={(e) => setCategory(e.target.value)}
+                onChange={(e) => setCategory(e.target.value as MealCategory)}
                 className="rounded border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface focus:outline-none focus:border-light-primary focus:ring-1 focus:ring-light-primary"
               >
                 <option value="Breakfast">Breakfast</option>

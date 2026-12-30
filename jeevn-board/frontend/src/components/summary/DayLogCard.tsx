@@ -1,6 +1,12 @@
 import { useState } from 'react';
+import type { DayLogItem, DayLogTabId } from '../../types/nutrition';
 
-const TABS = [
+interface DayLogTab {
+  id: DayLogTabId;
+  label: string;
+}
+
+const TABS: DayLogTab[] = [
   { id: 'up-next', label: 'Up next' },
   { id: 'completed', label: 'Completed' },
   { id: 'Supplements', label: 'Supplements' },
@@ -8,13 +14,18 @@ const TABS = [
   { id: 'Reminders', label: 'Reminders' },
 ];
 
-export default function DayLogCard({ items, onToggleItem }) {
-  const [activeTab, setActiveTab] = useState('up-next');
+interface DayLogCardProps {
+  items: DayLogItem[];
+  onToggleItem: (id: number) => void;
+}
+
+export default function DayLogCard({ items, onToggleItem }: DayLogCardProps) {
+  const [activeTab, setActiveTab] = useState<DayLogTabId>('up-next');
 
   const upNextItems = items.filter((i) => !i.completed);
   const completedItems = items.filter((i) => i.completed);
 
-  const visibleItems = (() => {
+  const visibleItems: DayLogItem[] = (() => {
     if (activeTab === 'up-next') return upNextItems;
     if (activeTab === 'completed') return completedItems;
     if (activeTab === 'Reminders') {
@@ -23,7 +34,7 @@ export default function DayLogCard({ items, onToggleItem }) {
     return items.filter((i) => i.category === activeTab);
   })();
 
-  const getTabLabel = (tab) => {
+  const getTabLabel = (tab: DayLogTab): string => {
     if (tab.id === 'up-next') return `${tab.label} (${upNextItems.length})`;
     if (tab.id === 'completed') return `${tab.label} (${completedItems.length})`;
     return tab.label;

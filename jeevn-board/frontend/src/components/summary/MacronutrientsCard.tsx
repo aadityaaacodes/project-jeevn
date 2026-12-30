@@ -1,7 +1,27 @@
-export default function MacronutrientsCard({ totals, goals }) {
+import type { DailyGoals, MacroTotals } from '../../types/nutrition';
+
+interface MacronutrientsCardProps {
+  totals: MacroTotals;
+  goals: DailyGoals;
+}
+
+interface MacroRowConfig {
+  label: string;
+  ariaLabel: string;
+  value: number;
+  goal: number;
+  dotClass: string;
+  barClass: string;
+  badgeClass: string;
+}
+
+export default function MacronutrientsCard({
+  totals,
+  goals,
+}: MacronutrientsCardProps) {
   const totalGrams = totals.p + totals.c + totals.f;
 
-  const rows = [
+  const rows: MacroRowConfig[] = [
     {
       label: 'Protein',
       ariaLabel: 'Protein progress',

@@ -1,4 +1,4 @@
-import { FOOTER_LINK_GROUPS } from '../../data/summaryData.js';
+import { FOOTER_LINK_GROUPS } from '../../data/summaryData';
 
 export default function Footer() {
   return (

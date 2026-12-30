@@ -1,4 +1,13 @@
-export const GOALS = {
+import type {
+  DailyGoals,
+  DayLogItem,
+  FooterLinkGroup,
+  MealEntry,
+  NavSection,
+  TrainingMetric,
+} from '../types/nutrition';
+
+export const GOALS: DailyGoals = {
   kcal: 2200,
   protein: 150,
   carbs: 245,
@@ -11,7 +20,7 @@ export const GOALS = {
   sleepMin: 480,
 };
 
-export const INITIAL_MEALS = [
+export const INITIAL_MEALS: MealEntry[] = [
   {
     id: 1,
     category: 'Breakfast',
@@ -62,7 +71,7 @@ export const INITIAL_MEALS = [
   },
 ];
 
-export const INITIAL_DAY_LOG = [
+export const INITIAL_DAY_LOG: DayLogItem[] = [
   {
     id: 101,
     category: 'Supplements',
@@ -137,7 +146,7 @@ export const INITIAL_DAY_LOG = [
   },
 ];
 
-export const TRAINING_METRICS = [
+export const TRAINING_METRICS: TrainingMetric[] = [
   {
     id: 'steps',
     title: 'Steps',
@@ -173,7 +182,7 @@ export const TRAINING_METRICS = [
   },
 ];
 
-export const NAV_SECTIONS = [
+export const NAV_SECTIONS: NavSection[] = [
   { id: 'summary', label: 'Summary', path: '/', active: true },
   { id: 'micros', label: 'Micros', path: '/micros', active: false },
   { id: 'macros', label: 'Macros', path: '/macros', active: false },
@@ -183,7 +192,7 @@ export const NAV_SECTIONS = [
   { id: 'projects', label: 'Projects', path: '/projects', active: false },
 ];
 
-export const FOOTER_LINK_GROUPS = [
+export const FOOTER_LINK_GROUPS: FooterLinkGroup[] = [
   {
     heading: 'Reports & Breakdowns',
     items: [

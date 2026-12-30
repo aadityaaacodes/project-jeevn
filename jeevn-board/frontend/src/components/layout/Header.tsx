@@ -1,7 +1,7 @@
-import { useRef, useState } from 'react';
-import { NAV_SECTIONS } from '../../data/summaryData.js';
+import { useRef, useState, type ChangeEvent } from 'react';
+import { NAV_SECTIONS } from '../../data/summaryData';
 
-function formatSelectedDate(date) {
+function formatSelectedDate(date: Date): string {
   const isToday =
     date.getFullYear() === 2026 && date.getMonth() === 11 && date.getDate() === 29;
   const shortMonthDay = date.toLocaleDateString('en-US', {
@@ -13,7 +13,7 @@ function formatSelectedDate(date) {
   return `${weekday}, ${shortMonthDay}`;
 }
 
-function toInputDateValue(date) {
+function toInputDateValue(date: Date): string {
   const yyyy = date.getFullYear();
   const mm = String(date.getMonth() + 1).padStart(2, '0');
   const dd = String(date.getDate()).padStart(2, '0');
@@ -21,10 +21,10 @@ function toInputDateValue(date) {
 }
 
 export default function Header() {
-  const [selectedDate, setSelectedDate] = useState(new Date(2026, 11, 29));
-  const dateInputRef = useRef(null);
+  const [selectedDate, setSelectedDate] = useState<Date>(() => new Date(2026, 11, 29));
+  const dateInputRef = useRef<HTMLInputElement | null>(null);
 
-  const shiftDate = (days) => {
+  const shiftDate = (days: number): void => {
     setSelectedDate((prev) => {
       const next = new Date(prev);
       next.setDate(next.getDate() + days);
@@ -32,7 +32,7 @@ export default function Header() {
     });
   };
 
-  const openDatePicker = () => {
+  const openDatePicker = (): void => {
     const input = dateInputRef.current;
     if (!input) return;
     if (typeof input.showPicker === 'function') {
@@ -42,7 +42,7 @@ export default function Header() {
     }
   };
 
-  const handleDateChange = (event) => {
+  const handleDateChange = (event: ChangeEvent<HTMLInputElement>): void => {
     if (!event.target.value) return;
     const [y, m, d] = event.target.value.split('-').map(Number);
     setSelectedDate(new Date(y, m - 1, d));

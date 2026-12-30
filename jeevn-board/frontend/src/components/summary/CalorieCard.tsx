@@ -1,6 +1,16 @@
-import ProgressRing from './ProgressRing.jsx';
+import ProgressRing from './ProgressRing';
 
-export default function CalorieCard({ consumed, goal, onOpenLogModal }) {
+interface CalorieCardProps {
+  consumed: number;
+  goal: number;
+  onOpenLogModal: () => void;
+}
+
+export default function CalorieCard({
+  consumed,
+  goal,
+  onOpenLogModal,
+}: CalorieCardProps) {
   const remaining = goal - consumed;
   const isOnTrack = consumed <= goal;
 

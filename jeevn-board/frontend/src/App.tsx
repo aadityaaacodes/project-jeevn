@@ -1,6 +1,6 @@
 import { Navigate, Route, Routes } from 'react-router-dom';
-import Layout from './components/layout/Layout.jsx';
-import SummaryPage from './pages/SummaryPage.jsx';
+import Layout from './components/layout/Layout';
+import SummaryPage from './pages/SummaryPage';
 
 export default function App() {
   return (

@@ -1,3 +1,17 @@
+import type { ReactNode } from 'react';
+
+interface ProgressRingProps {
+  size?: number;
+  radius?: number;
+  strokeWidth?: number;
+  value: number;
+  max: number;
+  color: string;
+  trackColor?: string;
+  ariaLabel: string;
+  children: ReactNode;
+}
+
 export default function ProgressRing({
   size = 112,
   radius = 45,
@@ -8,7 +22,7 @@ export default function ProgressRing({
   trackColor = '#EFEDF3',
   ariaLabel,
   children,
-}) {
+}: ProgressRingProps) {
   const viewBoxSize = size;
   const center = viewBoxSize / 2;
   const circumference = 2 * Math.PI * radius;

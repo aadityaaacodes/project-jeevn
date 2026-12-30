@@ -3,30 +3,31 @@ import {
   GOALS,
   INITIAL_DAY_LOG,
   INITIAL_MEALS,
-} from '../data/summaryData.js';
-import CalorieCard from '../components/summary/CalorieCard.jsx';
-import MacronutrientsCard from '../components/summary/MacronutrientsCard.jsx';
-import DayLogCard from '../components/summary/DayLogCard.jsx';
-import TrainingCard from '../components/summary/TrainingCard.jsx';
-import VitalsRow from '../components/summary/VitalsRow.jsx';
-import LogMealModal from '../components/summary/LogMealModal.jsx';
+} from '../data/summaryData';
+import type { DayLogItem, MacroTotals, MealEntry } from '../types/nutrition';
+import CalorieCard from '../components/summary/CalorieCard';
+import MacronutrientsCard from '../components/summary/MacronutrientsCard';
+import DayLogCard from '../components/summary/DayLogCard';
+import TrainingCard from '../components/summary/TrainingCard';
+import VitalsRow from '../components/summary/VitalsRow';
+import LogMealModal from '../components/summary/LogMealModal';
 
 export default function SummaryPage() {
-  const [meals, setMeals] = useState(INITIAL_MEALS);
-  const [dayLogItems, setDayLogItems] = useState(INITIAL_DAY_LOG);
-  const [waterMl, setWaterMl] = useState(1750);
-  const [caffeineMg, setCaffeineMg] = useState(140);
-  const [isLogModalOpen, setIsLogModalOpen] = useState(false);
+  const [meals, setMeals] = useState<MealEntry[]>(INITIAL_MEALS);
+  const [dayLogItems, setDayLogItems] = useState<DayLogItem[]>(INITIAL_DAY_LOG);
+  const [waterMl, setWaterMl] = useState<number>(1750);
+  const [caffeineMg, setCaffeineMg] = useState<number>(140);
+  const [isLogModalOpen, setIsLogModalOpen] = useState<boolean>(false);
 
-  const totals = useMemo(
+  const totals = useMemo<MacroTotals>(
     () =>
-      meals.reduce(
+      meals.reduce<MacroTotals>(
         (acc, meal) => {
           acc.kcal += meal.kcal;
           acc.p += meal.p;
           acc.c += meal.c;
           acc.f += meal.f;
-          acc.fiber += meal.fiber || 0;
+          acc.fiber += meal.fiber;
           return acc;
         },
         { kcal: 0, p: 0, c: 0, f: 0, fiber: 0 }
@@ -34,7 +35,7 @@ export default function SummaryPage() {
     [meals]
   );
 
-  const handleToggleDayLogItem = (id) => {
+  const handleToggleDayLogItem = (id: number): void => {
     setDayLogItems((prev) =>
       prev.map((item) =>
         item.id === id ? { ...item, completed: !item.completed } : item
@@ -42,7 +43,7 @@ export default function SummaryPage() {
     );
   };
 
-  const handleAddMeal = (meal) => {
+  const handleAddMeal = (meal: MealEntry): void => {
     setMeals((prev) => [...prev, meal]);
     setDayLogItems((prev) => [
       ...prev,
