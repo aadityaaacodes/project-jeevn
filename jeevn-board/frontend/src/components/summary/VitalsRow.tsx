@@ -138,7 +138,7 @@ export default function VitalsRow({
             onClick={onAddCaffeine}
             className="rounded-full bg-light-primary-tint text-light-primary px-gutter-sm py-gutter-xs font-label text-label-sm tabular-nums transition-colors duration-state-change hover:bg-light-surface-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary shrink-0"
           >
-            +1 cup
+            +80 mg
           </button>
         </div>
 
