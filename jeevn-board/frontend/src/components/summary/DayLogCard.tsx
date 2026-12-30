@@ -41,8 +41,8 @@ export default function DayLogCard({ items, onToggleItem }: DayLogCardProps) {
   };
 
   return (
-    <article className="lg:col-span-7 h-full bg-light-surface-container-lowest rounded-lg p-card-pad border border-light-outline-variant shadow-[0_2px_12px_rgba(26,27,31,0.04)] flex flex-col gap-gutter-lg">
-      <header className="flex flex-wrap items-start justify-between gap-gutter-md">
+    <article className="lg:col-span-7 lg:h-[384px] bg-light-surface-container-lowest rounded-lg p-card-pad border border-light-outline-variant shadow-[0_2px_12px_rgba(26,27,31,0.04)] flex flex-col gap-gutter-lg overflow-hidden">
+      <header className="flex flex-wrap items-start justify-between gap-gutter-md shrink-0">
         <div>
           <h2 className="font-headline text-headline-md text-light-on-surface">
             Day Log
@@ -82,7 +82,7 @@ export default function DayLogCard({ items, onToggleItem }: DayLogCardProps) {
 
       <div
         role="tabpanel"
-        className="flex-1 flex flex-col divide-y divide-light-outline-variant"
+        className="flex-1 min-h-0 overflow-y-auto pr-gutter-xs flex flex-col divide-y divide-light-outline-variant"
       >
         {visibleItems.length > 0 ? (
           visibleItems.map((item) => {
