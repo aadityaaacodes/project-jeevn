@@ -3,12 +3,14 @@ import ProgressRing from './ProgressRing';
 interface CalorieCardProps {
   consumed: number;
   goal: number;
+  activeEnergyKcal: number;
   onOpenLogModal: () => void;
 }
 
 export default function CalorieCard({
   consumed,
   goal,
+  activeEnergyKcal,
   onOpenLogModal,
 }: CalorieCardProps) {
   const remaining = goal - consumed;
@@ -98,7 +100,7 @@ export default function CalorieCard({
           </span>
         </div>
         <span className="font-label text-label-lg text-light-on-surface tabular-nums">
-          410 kcal
+          {activeEnergyKcal.toLocaleString('en-US')} kcal
         </span>
       </footer>
     </article>

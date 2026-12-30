@@ -72,6 +72,33 @@ export interface FooterLinkItem {
   hasArrow?: boolean;
 }
 
+export interface SleepSegments {
+  deepPct: number;
+  lightPct: number;
+  remPct: number;
+}
+
+export interface VitalsData {
+  activeEnergyKcal: number;
+  waterMl: number;
+  sugarG: number;
+  caffeineMg: number;
+  calciumMg: number;
+  sleepMinutes: number;
+  sleepLabel: string;
+  sleepSegments: SleepSegments;
+}
+
+export interface MockData {
+  goals: DailyGoals;
+  vitals: VitalsData;
+  meals: MealEntry[];
+  dayLog: DayLogItem[];
+  trainingMetrics: TrainingMetric[];
+  navSections: NavSection[];
+  footerLinkGroups: FooterLinkGroup[];
+}
+
 export interface FooterLinkGroup {
   heading: string;
   items: FooterLinkItem[];

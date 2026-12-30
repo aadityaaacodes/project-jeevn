@@ -1,4 +1,4 @@
-import type { DailyGoals } from '../../types/nutrition';
+import type { DailyGoals, VitalsData } from '../../types/nutrition';
 import ProgressRing from './ProgressRing';
 
 interface ReportButtonProps {
@@ -24,6 +24,7 @@ function ReportButton({ label }: ReportButtonProps) {
 interface VitalsRowProps {
   waterMl: number;
   caffeineMg: number;
+  vitals: VitalsData;
   goals: DailyGoals;
   onAddWater: () => void;
   onAddCaffeine: () => void;
@@ -32,6 +33,7 @@ interface VitalsRowProps {
 export default function VitalsRow({
   waterMl,
   caffeineMg,
+  vitals,
   goals,
   onAddWater,
   onAddCaffeine,
@@ -101,13 +103,13 @@ export default function VitalsRow({
             size={112}
             radius={45}
             strokeWidth={10}
-            value={28}
+            value={vitals.sugarG}
             max={goals.sugarG}
             color="#B45309"
             ariaLabel="Sugar intake progress"
           >
             <span className="font-title text-title-lg text-light-on-surface tabular-nums">
-              28 g
+              {vitals.sugarG} g
             </span>
             <span className="font-label text-label-sm text-light-on-surface-variant tabular-nums">
               / {goals.sugarG} g
@@ -180,16 +182,16 @@ export default function VitalsRow({
             size={112}
             radius={45}
             strokeWidth={10}
-            value={820}
+            value={vitals.calciumMg}
             max={goals.calciumMg}
             color="#15803D"
             ariaLabel="Calcium intake progress"
           >
             <span className="font-title text-title-lg text-light-on-surface tabular-nums">
-              820 mg
+              {vitals.calciumMg.toLocaleString('en-US')} mg
             </span>
             <span className="font-label text-label-sm text-light-on-surface-variant tabular-nums">
-              / 1,000
+              / {goals.calciumMg.toLocaleString('en-US')}
             </span>
           </ProgressRing>
         </div>
@@ -213,23 +215,32 @@ export default function VitalsRow({
         <div className="flex flex-col gap-gutter-xs">
           <div className="flex items-baseline gap-gutter-xs tabular-nums">
             <span className="font-headline text-headline-md text-light-on-surface">
-              7h 45m
+              {vitals.sleepLabel}
             </span>
             <span className="font-body text-body-md text-light-on-surface-variant">
-              / 8h
+              / {Math.round(goals.sleepMin / 60)}h
             </span>
           </div>
           <div
             className="w-full h-2.5 rounded-full bg-light-surface-container overflow-hidden flex"
             role="progressbar"
             aria-label="Sleep report duration"
-            aria-valuenow={465}
+            aria-valuenow={vitals.sleepMinutes}
             aria-valuemin={0}
             aria-valuemax={goals.sleepMin}
           >
-            <div className="h-full bg-light-secondary" style={{ width: '24%' }} />
-            <div className="h-full bg-light-secondary-container" style={{ width: '22%' }} />
-            <div className="h-full bg-light-tertiary-container" style={{ width: '51%' }} />
+            <div
+              className="h-full bg-light-secondary"
+              style={{ width: `${vitals.sleepSegments.deepPct}%` }}
+            />
+            <div
+              className="h-full bg-light-secondary-container"
+              style={{ width: `${vitals.sleepSegments.lightPct}%` }}
+            />
+            <div
+              className="h-full bg-light-tertiary-container"
+              style={{ width: `${vitals.sleepSegments.remPct}%` }}
+            />
           </div>
         </div>
 

@@ -3,7 +3,9 @@ import {
   GOALS,
   INITIAL_DAY_LOG,
   INITIAL_MEALS,
+  INITIAL_VITALS,
 } from '../data/summaryData';
+import { useLocalStorageState } from '../hooks/useLocalStorageState';
 import type { DayLogItem, MacroTotals, MealEntry } from '../types/nutrition';
 import CalorieCard from '../components/summary/CalorieCard';
 import MacronutrientsCard from '../components/summary/MacronutrientsCard';
@@ -12,11 +14,30 @@ import TrainingCard from '../components/summary/TrainingCard';
 import VitalsRow from '../components/summary/VitalsRow';
 import LogMealModal from '../components/summary/LogMealModal';
 
+const STORAGE_KEYS = {
+  meals: 'jeevn-board.v1.meals',
+  dayLog: 'jeevn-board.v1.dayLog',
+  waterMl: 'jeevn-board.v1.waterMl',
+  caffeineMg: 'jeevn-board.v1.caffeineMg',
+} as const;
+
 export default function SummaryPage() {
-  const [meals, setMeals] = useState<MealEntry[]>(INITIAL_MEALS);
-  const [dayLogItems, setDayLogItems] = useState<DayLogItem[]>(INITIAL_DAY_LOG);
-  const [waterMl, setWaterMl] = useState<number>(1750);
-  const [caffeineMg, setCaffeineMg] = useState<number>(140);
+  const [meals, setMeals] = useLocalStorageState<MealEntry[]>(
+    STORAGE_KEYS.meals,
+    INITIAL_MEALS
+  );
+  const [dayLogItems, setDayLogItems] = useLocalStorageState<DayLogItem[]>(
+    STORAGE_KEYS.dayLog,
+    INITIAL_DAY_LOG
+  );
+  const [waterMl, setWaterMl] = useLocalStorageState<number>(
+    STORAGE_KEYS.waterMl,
+    INITIAL_VITALS.waterMl
+  );
+  const [caffeineMg, setCaffeineMg] = useLocalStorageState<number>(
+    STORAGE_KEYS.caffeineMg,
+    INITIAL_VITALS.caffeineMg
+  );
   const [isLogModalOpen, setIsLogModalOpen] = useState<boolean>(false);
 
   const totals = useMemo<MacroTotals>(
@@ -69,6 +90,7 @@ export default function SummaryPage() {
         <CalorieCard
           consumed={totals.kcal}
           goal={GOALS.kcal}
+          activeEnergyKcal={INITIAL_VITALS.activeEnergyKcal}
           onOpenLogModal={() => setIsLogModalOpen(true)}
         />
         <MacronutrientsCard totals={totals} goals={GOALS} />
@@ -87,6 +109,7 @@ export default function SummaryPage() {
       <VitalsRow
         waterMl={waterMl}
         caffeineMg={caffeineMg}
+        vitals={INITIAL_VITALS}
         goals={GOALS}
         onAddWater={() => setWaterMl((prev) => prev + 250)}
         onAddCaffeine={() => setCaffeineMg((prev) => prev + 80)}
