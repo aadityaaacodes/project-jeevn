@@ -82,9 +82,9 @@ export default function SummaryPage() {
 
   return (
     <>
-      {/* Row 1: Daily Calorie Ring (5 cols) + Macronutrients Breakdown (7 cols) */}
+      {/* Row 1: Daily Calorie Ring (5 cols) + Day Log (7 cols) */}
       <section
-        aria-label="Daily Calories and Macros"
+        aria-label="Daily Calories and Day Log"
         className="grid grid-cols-1 lg:grid-cols-12 gap-grid-gap items-stretch"
       >
         <CalorieCard
@@ -93,15 +93,15 @@ export default function SummaryPage() {
           activeEnergyKcal={INITIAL_VITALS.activeEnergyKcal}
           onOpenLogModal={() => setIsLogModalOpen(true)}
         />
-        <MacronutrientsCard totals={totals} goals={GOALS} />
+        <DayLogCard items={dayLogItems} onToggleItem={handleToggleDayLogItem} />
       </section>
 
-      {/* Row 2: Day Log (7 cols) + Training (5 cols) */}
+      {/* Row 2: Macronutrients Breakdown (7 cols) + Training (5 cols) */}
       <section
-        aria-label="Day Log and Training"
+        aria-label="Macronutrients and Training"
         className="grid grid-cols-1 lg:grid-cols-12 gap-grid-gap items-stretch"
       >
-        <DayLogCard items={dayLogItems} onToggleItem={handleToggleDayLogItem} />
+        <MacronutrientsCard totals={totals} goals={GOALS} />
         <TrainingCard />
       </section>
 
