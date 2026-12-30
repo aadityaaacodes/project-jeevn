@@ -14,10 +14,10 @@ Vitals & Fuel is designed for everyday people tracking their daily calorie intak
 
 The palette pairs a cool pale-neutral canvas and pure white card surfaces with deep charcoal ink (`#1A1B1F`). Color is used with strict restraint: a warm coral-crimson primary represents daily energy and calories, while distinct accessible accents distinguish Protein (blue), Carbohydrates (emerald), and Fats (amber). Functional status colors (success, warning, error) remain separate from macro hues.
 
-- **Primary (Energy / Calories):** Warm coral-crimson for the primary calorie ring, active meal progress, and key actions.
-- **Secondary (Protein):** Crisp cobalt blue for protein progress indicators and tags.
-- **Tertiary (Carbohydrates):** Deep emerald teal for carbohydrate tracking and fiber highlights.
-- **Macro Fat & Status:** Warm amber for dietary fat tracking; dedicated semantic green, amber, and red for goal attainment and alerts.
+- **Primary (Energy / Calories):** Warm coral-crimson for the primary calorie ring, active meal progress, caffeine quick-tracker ring, and key actions.
+- **Secondary (Protein):** Crisp cobalt blue for protein progress indicators, water hydration ring, sleep deep/light segments, and tags.
+- **Tertiary (Carbohydrates):** Deep emerald teal for carbohydrate tracking, sleep REM highlight, and fiber highlights.
+- **Macro Fat & Status:** Warm amber for dietary fat and sugar tracking; dedicated semantic green (`success`) for goal attainment, fiber, and calcium, plus amber/red for warnings and alerts.
 
 ```yaml
 colors:
@@ -114,9 +114,18 @@ colors:
 
 Default mode is **light** (`bg-light-surface text-light-on-surface`). Never use pure `#000000` for surfaces. Never use color alone to convey macro or status meaning—always pair color with a clear text label and unit.
 
+**SVG Progress Ring Token Mapping:** When passing colors directly to SVG stroke attributes, use exact token hex values rather than ad-hoc colors:
+- Calorie / Caffeine ring stroke: `#D92D4B` (`light-primary-container`)
+- Water ring stroke: `#0070EB` (`light-secondary-container`)
+- Sugar ring stroke: `#B45309` (`macro-fat`)
+- Calcium ring stroke: `#15803D` (`success`)
+- Ring track stroke: `#EFEDF3` (`light-surface-container`)
+
+> **Note (Dark Mode):** `dark` omits the `*-tint` / `on-*-tint` keys defined in `light`. Add matching dark tint tokens before enabling a dark-mode toggle.
+
 ## Typography
 
-A calm, neo-grotesque pairing keeps nutritional data effortless to scan. **Wix Madefor Display** brings friendly geometric clarity to calorie totals and section headings, while **Instrument Sans** handles meal rows, macro labels, and body copy with generous x-height. **Source Code Pro** is reserved for optional nutrition-label or macro ratio readouts. All numeric metrics, calorie counts, percentages, and timestamps must use `tabular-nums`.
+A calm, neo-grotesque pairing keeps nutritional data effortless to scan. **Wix Madefor Display** brings friendly geometric clarity to calorie totals and section headings, while **Instrument Sans** handles meal rows, macro labels, and body copy with generous x-height. **Source Code Pro** is reserved for optional nutrition-label or macro ratio readouts. **Material Symbols Outlined** (`wght,FILL@100..700,0..1`, `1em` square box) serves as the icon font, with `FILL: 1` reserved for the brand heart mark and `arrow_outward` for report/link affordances. All numeric metrics, calorie counts, percentages, and timestamps must use `tabular-nums`.
 
 ```yaml
 typography:
@@ -208,9 +217,15 @@ typography:
 
 ## Layout & Spacing
 
-The desktop layout uses a centered **Fixed-Max-Width 12-Column Grid** (`max-w-7xl`, max 1280px) with generous outer margins and a single-row crisp white top navigation header. Primary dashboard cards sit in a balanced bento grid: a dominant top summary row pairing daily calories consumed/remaining with the three macronutrient progress rings/bars, followed by a two-column split for Today's Meals and Weekly Calorie & Macro Trends.
+The desktop layout uses a centered **Fixed-Max-Width 12-Column Grid** (`max-w-7xl`, max 1280px) with generous outer margins and a sticky single-row crisp white top navigation header featuring the brand mark & sync indicator, a date stepper with calendar picker, and capsule section switcher tabs (`Summary`, `Micros`, `Macros`, `Focus Groups`, `Meal Planner`, `Confession Box`, `Projects`).
 
-On narrower viewports (`< 768px`), the 12-column grid collapses cleanly to a single-column vertical stack with `16px` page padding and `-mobile` display tokens. Built on a strict `4px` / `8px` spacing scale: internal card padding is `24px`, while grid gaps between cards are `20px` to `24px`.
+The `jeevn-board-summary` bento grid is organized into three balanced rows plus a footer:
+- **Row 1 (5 / 7 split on `lg`):** `Calories Consumed` ring card + `Macronutrients` bars card (Protein, Carbs, Fat, Fiber).
+- **Row 2 (7 / 5 split on `lg`):** `Day Log` checklist card (filter tabs: `Up next`, `Completed`, `Supplements`, `Meals`, `Reminders`) + `Training` summary card (Steps, Active Energy, Heart Rate).
+- **Row 3 (5-column grid on `lg`, 2 on `sm`, 1 on mobile):** Daily Vitals & Intake — `Water`, `Sugar Intake`, `Caffeine`, `Calcium Intake`, and `Sleep Report`.
+- **Footer:** 4-column quick-links grid (`Reports & Breakdowns`, `Daily Trackers`, `jeevn-board Spaces`, `Settings & Sync`).
+
+On narrower viewports (`< 768px`), grids collapse cleanly to single-column vertical stacks with `16px` (`gutter-lg`) page padding and `-mobile` display tokens. Built on a strict `4px` / `8px` spacing scale: standard cards, modals, and the footer use `24px` (`card-pad`) padding, while compact summary/vitals bento cards use `16px` (`gutter-lg`). Grid gaps between cards are `20px` (`grid-gap`), and vertical spacing between sections is `32px` (`section`).
 
 ```yaml
 spacing:
@@ -226,11 +241,19 @@ spacing:
 
 ## Elevation & Depth
 
-Hierarchy is achieved through **Tonal Layering** combined with **Ultra-Soft Ambient Shadows**, echoing Apple Health's tactile card surfaces. The page canvas sits at `surface` (`#F4F3F8`), while primary interactive cards sit at `surface-container-lowest` (`#FFFFFF`) with a subtle `0 2px 12px rgba(26, 27, 31, 0.04)` ambient shadow and `1px` low-contrast `outline-variant` hairline only where needed for crisp edge definition. Nested summary tiles inside a card use `surface-container-low` (`#F4F3F8`) with no shadow. Never use heavy drop shadows, neon glows, or backdrop-blur glassmorphism on data cards.
+Hierarchy is achieved through **Tonal Layering** combined with **Ultra-Soft Ambient Shadows**, echoing Apple Health's tactile card surfaces. The page canvas sits at `surface` (`#F4F3F8`), while primary interactive cards sit at `surface-container-lowest` (`#FFFFFF`) with a subtle ambient shadow and `1px` low-contrast `outline-variant` hairline only where needed for crisp edge definition. Nested summary tiles inside a card use `surface-container-low` (`#F4F3F8`) with no shadow.
+
+Canonical shadow levels used across the app:
+- **Active segmented control / tab pill:** `0 1px 4px rgba(26, 27, 31, 0.06)`
+- **Elevated dashboard card:** `0 2px 12px rgba(26, 27, 31, 0.04)`
+- **Modal / dialog:** `0 12px 36px rgba(26, 27, 31, 0.14)`
+- **Upcoming Day Log time chip accent:** `0 0 12px rgba(217, 45, 75, 0.24)` (reserved strictly for upcoming time pills)
+
+Never use heavy drop shadows, neon glows, or backdrop-blur glassmorphism on data cards.
 
 ## Shapes
 
-Generous, friendly corner radii define the Apple Health-inspired aesthetic. Primary dashboard cards use `20px` (`rounded-xl`), nested inner tiles and meal rows use `12px` (`rounded-md`), and all interactive controls—segmented time toggles, filter chips, macro progress tracks, and primary action buttons—use full-radius capsule pills (`9999px`).
+Generous, friendly corner radii define the Apple Health-inspired aesthetic. Primary dashboard cards use `20px` (`rounded-lg`), modals/dialogs use `24px` (`rounded-xl`), nested inner tiles and meal rows use `12px` (`rounded` / `DEFAULT`), and all interactive controls—segmented time toggles, filter chips, macro progress tracks, and primary action buttons—use full-radius capsule pills (`rounded-full`, `9999px`).
 
 ```yaml
 rounded:
@@ -272,12 +295,17 @@ motion:
 
 ## Components
 
-Component implementations live as individual HTML sticker sheet files in
-`components/`. Each file contains the canonical, styled HTML components with
-`<!-- COMPONENT: name -->` comment markers. Read each file before use.
+### Interaction States
+- **Disabled navigation / placeholder actions:** Render with `text-light-on-surface-variant/60`, `cursor-not-allowed`, and `aria-disabled="true"` (and `disabled` on `<button>` elements) while target routes or reports are not yet implemented.
 
+### Reference Stitch Files
+Canonical HTML sticker sheets live in the Stitch project under `components/`:
 - **Badge** → `@components/badge.html` — `badge-numeric`, `badge-dot`
 - **Button** → `@components/button.html` — `button-primary`, `button-icon`, `button-with-icon`
 - **Card** → `@components/card.html` — `card-elevated`, `card-action`, `card-interactive`, `card-interactive-2`
 - **Tabs** → `@components/tabs.html` — `tabs-horizontal`, `tabs-with-icon`
 - **Typography** → `@components/typography.html` — `typography-display`, `typography-body`, `typography-label`
+
+### React Frontend Implementation (`jeevn-board/frontend/src/components/`)
+- **Layout:** `layout/Layout.jsx`, `layout/Header.jsx`, `layout/Footer.jsx`
+- **Summary:** `summary/CalorieCard.jsx`, `summary/MacronutrientsCard.jsx`, `summary/DayLogCard.jsx`, `summary/TrainingCard.jsx`, `summary/VitalsRow.jsx`, `summary/ProgressRing.jsx`, `summary/LogMealModal.jsx`
