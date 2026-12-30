@@ -1,6 +1,6 @@
 # project-jeevn
 
-`project-jeevn` includes a suite of features designed to help you understand nutrition, discover campus dining options, and track your personal health:
+`project-jeevn` (**Journery Enhancement Encourage Vitality & Nutrition**) includes a suite of features designed to help you understand nutrition, discover campus dining options, and track your personal health:
 
 ## Features
 
