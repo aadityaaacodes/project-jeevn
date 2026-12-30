@@ -186,11 +186,10 @@
   ],
   "navSections": [
     { "id": "summary", "label": "Summary", "path": "/", "active": true },
-    { "id": "micros", "label": "Micros", "path": "/micros", "active": false },
-    { "id": "macros", "label": "Macros", "path": "/macros", "active": false },
+    { "id": "nutrition", "label": "Nutrition", "path": "/nutrition", "active": false },
+    { "id": "consumption", "label": "Consumption", "path": "/consumption", "active": false },
+    { "id": "planner", "label": "Planner", "path": "/planner", "active": false },
     { "id": "focus-groups", "label": "Focus Groups", "path": "/focus-groups", "active": false },
-    { "id": "meal-planner", "label": "Meal Planner", "path": "/meal-planner", "active": false },
-    { "id": "confession-box", "label": "Confession Box", "path": "/confession-box", "active": false },
     { "id": "projects", "label": "Projects", "path": "/projects", "active": false }
   ],
   "footerLinkGroups": [
