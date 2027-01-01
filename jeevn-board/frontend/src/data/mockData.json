@@ -186,7 +186,7 @@
   ],
   "navSections": [
     { "id": "summary", "label": "Summary", "path": "/", "active": true },
-    { "id": "nutrition", "label": "Nutrition", "path": "/nutrition", "active": false },
+    { "id": "nutrition", "label": "Nutrition", "path": "/nutrition", "active": true },
     { "id": "consumption", "label": "Consumption", "path": "/consumption", "active": false },
     { "id": "planner", "label": "Planner", "path": "/planner", "active": false },
     { "id": "focus-groups", "label": "Focus Groups", "path": "/focus-groups", "active": false },

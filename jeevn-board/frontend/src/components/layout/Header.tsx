@@ -1,4 +1,5 @@
 import { useRef, useState, type ChangeEvent } from 'react';
+import { NavLink } from 'react-router-dom';
 import { NAV_SECTIONS } from '../../data/summaryData';
 
 function formatSelectedDate(date: Date): string {
@@ -128,30 +129,33 @@ export default function Header() {
             </div>
           </div>
 
-          {/* Section Switcher — only Summary is active; navigation links disabled for now */}
+          {/* Section Switcher — Summary and Nutrition active; remaining tabs disabled for now */}
           <nav aria-label="Dashboard sections">
-            <div
-              role="tablist"
-              aria-label="Dashboard sections"
-              className="inline-flex flex-wrap items-center gap-gutter-xs rounded-full bg-light-surface-container-low p-gutter-xs border border-light-outline-variant"
-            >
-              {NAV_SECTIONS.map((section) => (
-                <button
-                  key={section.id}
-                  type="button"
-                  role="tab"
-                  aria-selected={section.active}
-                  aria-disabled={!section.active}
-                  disabled={!section.active}
-                  className={
-                    section.active
-                      ? 'rounded-full bg-light-surface-container-lowest text-light-on-surface px-gutter-md py-gutter-xs shadow-[0_1px_4px_rgba(26,27,31,0.06)] font-label text-label-md transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary'
-                      : 'rounded-full text-light-on-surface-variant/60 px-gutter-md py-gutter-xs font-label text-label-md cursor-not-allowed'
-                  }
-                >
-                  {section.label}
-                </button>
-              ))}
+            <div className="inline-flex flex-wrap items-center gap-gutter-xs rounded-full bg-light-surface-container-low p-gutter-xs border border-light-outline-variant">
+              {NAV_SECTIONS.map((section) =>
+                section.active ? (
+                  <NavLink
+                    key={section.id}
+                    to={section.path}
+                    end={section.path === '/'}
+                    className={({ isActive }) =>
+                      isActive
+                        ? 'rounded-full bg-light-surface-container-lowest text-light-on-surface px-gutter-md py-gutter-xs shadow-[0_1px_4px_rgba(26,27,31,0.06)] font-label text-label-md transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary'
+                        : 'rounded-full text-light-on-surface-variant px-gutter-md py-gutter-xs font-label text-label-md transition-colors duration-state-change ease-state-change hover:text-light-on-surface focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary'
+                    }
+                  >
+                    {section.label}
+                  </NavLink>
+                ) : (
+                  <span
+                    key={section.id}
+                    aria-disabled="true"
+                    className="rounded-full text-light-on-surface-variant/60 px-gutter-md py-gutter-xs font-label text-label-md cursor-not-allowed select-none"
+                  >
+                    {section.label}
+                  </span>
+                )
+              )}
             </div>
           </nav>
         </div>

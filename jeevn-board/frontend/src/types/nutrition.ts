@@ -103,3 +103,37 @@ export interface FooterLinkGroup {
   heading: string;
   items: FooterLinkItem[];
 }
+
+export type NutrientAccent = 'primary' | 'secondary' | 'tertiary' | 'fat' | 'success';
+
+export interface NutrientSourceItem {
+  time: string;
+  label: string;
+  amount: string;
+}
+
+export interface NutrientEntry {
+  id: string;
+  name: string;
+  value: number;
+  goal: number;
+  unit: string;
+  valueDisplay: string;
+  goalDisplay: string;
+  remainingDisplay: string;
+  goalPctLabel: string;
+  detailHeading?: string;
+  ringColor: string;
+  accent: NutrientAccent;
+  ariaLabel: string;
+  upcomingSources: NutrientSourceItem[];
+  topSources: NutrientSourceItem[];
+  trivia?: string;
+}
+
+export interface NutritionPageData {
+  macronutrients: NutrientEntry[];
+  extras: NutrientEntry[];
+  vitamins: NutrientEntry[];
+  minerals: NutrientEntry[];
+}

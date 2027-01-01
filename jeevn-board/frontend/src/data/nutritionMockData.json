@@ -1,0 +1,1438 @@
+{
+  "macronutrients": [
+    {
+      "id": "protein",
+      "name": "Protein",
+      "value": 129,
+      "goal": 150,
+      "unit": "g",
+      "valueDisplay": "129 g",
+      "goalDisplay": "/ 150 g",
+      "remainingDisplay": "21 g",
+      "goalPctLabel": "86% of daily goal",
+      "ringColor": "#0070EB",
+      "accent": "secondary",
+      "ariaLabel": "Protein intake progress",
+      "upcomingSources": [
+        {
+          "time": "8:30 PM",
+          "label": "Evening cottage cheese",
+          "amount": "16 g"
+        },
+        {
+          "time": "9:30 PM",
+          "label": "Casein / whey shake",
+          "amount": "5 g"
+        }
+      ],
+      "topSources": [
+        {
+          "time": "12:45 PM",
+          "label": "Herb-roasted chicken breast",
+          "amount": "48 g"
+        },
+        {
+          "time": "8:45 AM",
+          "label": "Greek yogurt & whey bowl",
+          "amount": "36 g"
+        },
+        {
+          "time": "6:15 PM",
+          "label": "Lentil & quinoa salad",
+          "amount": "24 g"
+        }
+      ]
+    },
+    {
+      "id": "carbs",
+      "name": "Carbs",
+      "value": 198,
+      "goal": 245,
+      "unit": "g",
+      "valueDisplay": "198 g",
+      "goalDisplay": "/ 245 g",
+      "remainingDisplay": "47 g",
+      "goalPctLabel": "81% of daily goal",
+      "ringColor": "#008366",
+      "accent": "tertiary",
+      "ariaLabel": "Carbohydrates intake progress",
+      "upcomingSources": [
+        {
+          "time": "7:10 PM",
+          "label": "Dinner sweet potato side",
+          "amount": "32 g"
+        },
+        {
+          "time": "8:45 PM",
+          "label": "Evening berries",
+          "amount": "15 g"
+        }
+      ],
+      "topSources": [
+        {
+          "time": "12:45 PM",
+          "label": "Roasted sweet potato & greens",
+          "amount": "64 g"
+        },
+        {
+          "time": "8:45 AM",
+          "label": "Steel-cut oats & berries",
+          "amount": "58 g"
+        },
+        {
+          "time": "8:45 AM",
+          "label": "Sourdough toast & fruit",
+          "amount": "46 g"
+        }
+      ]
+    },
+    {
+      "id": "fat",
+      "name": "Fat",
+      "value": 54,
+      "goal": 62,
+      "unit": "g",
+      "valueDisplay": "54 g",
+      "goalDisplay": "/ 62 g",
+      "remainingDisplay": "8 g",
+      "goalPctLabel": "87% of daily goal",
+      "ringColor": "#B45309",
+      "accent": "fat",
+      "ariaLabel": "Dietary fat intake progress",
+      "upcomingSources": [
+        {
+          "time": "8:30 PM",
+          "label": "Walnuts (evening snack)",
+          "amount": "6 g"
+        },
+        {
+          "time": "7:10 PM",
+          "label": "Olive oil drizzle",
+          "amount": "2 g"
+        }
+      ],
+      "topSources": [
+        {
+          "time": "3:30 PM",
+          "label": "Avocado & extra-virgin olive oil",
+          "amount": "22 g"
+        },
+        {
+          "time": "4:00 PM",
+          "label": "Roasted almonds & chia seeds",
+          "amount": "18 g"
+        },
+        {
+          "time": "8:45 AM",
+          "label": "Whole eggs (2 large)",
+          "amount": "10 g"
+        }
+      ]
+    },
+    {
+      "id": "fiber",
+      "name": "Fiber",
+      "value": 26,
+      "goal": 30,
+      "unit": "g",
+      "valueDisplay": "26 g",
+      "goalDisplay": "/ 30 g",
+      "remainingDisplay": "4 g",
+      "goalPctLabel": "87% of daily goal",
+      "ringColor": "#15803D",
+      "accent": "success",
+      "ariaLabel": "Dietary fiber intake progress",
+      "upcomingSources": [
+        {
+          "time": "8:45 PM",
+          "label": "Small pear (evening)",
+          "amount": "4 g"
+        },
+        {
+          "time": "9:15 PM",
+          "label": "Chia water",
+          "amount": "2 g"
+        }
+      ],
+      "topSources": [
+        {
+          "time": "12:45 PM",
+          "label": "Lentil & quinoa salad",
+          "amount": "11 g"
+        },
+        {
+          "time": "4:00 PM",
+          "label": "Raspberries & chia seeds",
+          "amount": "9 g"
+        },
+        {
+          "time": "6:15 PM",
+          "label": "Steamed broccoli & greens",
+          "amount": "6 g"
+        }
+      ]
+    }
+  ],
+  "extras": [
+    {
+      "id": "sugar",
+      "name": "Sugar",
+      "value": 28,
+      "goal": 36,
+      "unit": "g",
+      "valueDisplay": "28 g",
+      "goalDisplay": "/ 36 g",
+      "remainingDisplay": "8 g",
+      "goalPctLabel": "78% of daily cap",
+      "ringColor": "#B45309",
+      "accent": "fat",
+      "ariaLabel": "Sugar intake progress",
+      "upcomingSources": [
+        {
+          "time": "8:45 PM",
+          "label": "Fresh berries (evening)",
+          "amount": "5 g"
+        },
+        {
+          "time": "9:00 PM",
+          "label": "No added sugar planned",
+          "amount": "0 g"
+        }
+      ],
+      "topSources": [
+        {
+          "time": "8:15 AM",
+          "label": "Greek yogurt & honey drizzle",
+          "amount": "12 g"
+        },
+        {
+          "time": "4:00 PM",
+          "label": "Fresh berries & banana",
+          "amount": "11 g"
+        },
+        {
+          "time": "1:15 PM",
+          "label": "Matcha oat latte",
+          "amount": "5 g"
+        }
+      ]
+    },
+    {
+      "id": "caffeine",
+      "name": "Caffeine",
+      "value": 140,
+      "goal": 300,
+      "unit": "mg",
+      "valueDisplay": "140 mg",
+      "goalDisplay": "/ 300 mg",
+      "remainingDisplay": "160 mg",
+      "goalPctLabel": "47% of daily cap",
+      "ringColor": "#D92D4B",
+      "accent": "primary",
+      "ariaLabel": "Caffeine intake progress",
+      "upcomingSources": [
+        {
+          "time": "7:30 PM",
+          "label": "Decaf herbal tea",
+          "amount": "0 mg"
+        },
+        {
+          "time": "2:00 PM",
+          "label": "Daily caffeine cutoff",
+          "amount": "0 mg"
+        }
+      ],
+      "topSources": [
+        {
+          "time": "8:15 AM",
+          "label": "Morning pour-over coffee",
+          "amount": "95 mg"
+        },
+        {
+          "time": "1:30 PM",
+          "label": "Afternoon matcha latte",
+          "amount": "45 mg"
+        }
+      ]
+    },
+    {
+      "id": "water",
+      "name": "Water",
+      "value": 2.1,
+      "goal": 2.5,
+      "unit": "L",
+      "valueDisplay": "2.1 L",
+      "goalDisplay": "/ 2.5 L",
+      "remainingDisplay": "0.4 L",
+      "goalPctLabel": "84% of daily goal",
+      "detailHeading": "Hydration Log Today",
+      "ringColor": "#0070EB",
+      "accent": "secondary",
+      "ariaLabel": "Water intake progress",
+      "upcomingSources": [
+        {
+          "time": "6:30 PM",
+          "label": "Evening hydration target",
+          "amount": "0.4 L"
+        },
+        {
+          "time": "8:45 PM",
+          "label": "Herbal tea before bed",
+          "amount": "0.25 L"
+        }
+      ],
+      "topSources": [
+        {
+          "time": "8:15 AM",
+          "label": "Morning electrolyte bottle",
+          "amount": "0.8 L"
+        },
+        {
+          "time": "1:15 PM",
+          "label": "Midday & post-workout water",
+          "amount": "0.9 L"
+        },
+        {
+          "time": "1:15 PM",
+          "label": "Afternoon herbal tea & glass",
+          "amount": "0.4 L"
+        }
+      ]
+    }
+  ],
+  "vitamins": [
+    {
+      "id": "vitamin-a",
+      "name": "Vitamin A",
+      "value": 740,
+      "goal": 900,
+      "unit": "mcg",
+      "valueDisplay": "740 mcg",
+      "goalDisplay": "/ 900 mcg",
+      "remainingDisplay": "160 mcg",
+      "goalPctLabel": "82% of daily goal",
+      "ringColor": "#008366",
+      "accent": "tertiary",
+      "ariaLabel": "Vitamin A intake progress",
+      "upcomingSources": [
+        {
+          "time": "7:10 PM",
+          "label": "Steamed carrots at dinner",
+          "amount": "120 mcg"
+        },
+        {
+          "time": "7:10 PM",
+          "label": "Parsley garnish",
+          "amount": "40 mcg"
+        }
+      ],
+      "topSources": [
+        {
+          "time": "12:45 PM",
+          "label": "Roasted sweet potato",
+          "amount": "520 mcg"
+        },
+        {
+          "time": "8:45 AM",
+          "label": "Baby spinach & eggs",
+          "amount": "220 mcg"
+        }
+      ],
+      "trivia": "Supports vision, skin integrity, and immune defense."
+    },
+    {
+      "id": "vitamin-b1",
+      "name": "Vitamin B1",
+      "value": 1.0,
+      "goal": 1.2,
+      "unit": "mg",
+      "valueDisplay": "1.0 mg",
+      "goalDisplay": "/ 1.2 mg",
+      "remainingDisplay": "0.2 mg",
+      "goalPctLabel": "83% of daily goal",
+      "ringColor": "#0070EB",
+      "accent": "secondary",
+      "ariaLabel": "Vitamin B1 intake progress",
+      "upcomingSources": [
+        {
+          "time": "7:10 PM",
+          "label": "Toasted sunflower seeds",
+          "amount": "0.15 mg"
+        },
+        {
+          "time": "7:10 PM",
+          "label": "Whole-grain dinner side",
+          "amount": "0.05 mg"
+        }
+      ],
+      "topSources": [
+        {
+          "time": "8:15 AM",
+          "label": "Steel-cut oats & sunflower seeds",
+          "amount": "0.6 mg"
+        },
+        {
+          "time": "1:15 PM",
+          "label": "Lentil & quinoa salad",
+          "amount": "0.4 mg"
+        }
+      ],
+      "trivia": "Essential for converting carbohydrates into cellular energy."
+    },
+    {
+      "id": "vitamin-b2",
+      "name": "Vitamin B2",
+      "value": 1.1,
+      "goal": 1.3,
+      "unit": "mg",
+      "valueDisplay": "1.1 mg",
+      "goalDisplay": "/ 1.3 mg",
+      "remainingDisplay": "0.2 mg",
+      "goalPctLabel": "85% of daily goal",
+      "ringColor": "#15803D",
+      "accent": "success",
+      "ariaLabel": "Vitamin B2 intake progress",
+      "upcomingSources": [
+        {
+          "time": "8:30 PM",
+          "label": "Evening kefir glass",
+          "amount": "0.15 mg"
+        },
+        {
+          "time": "8:45 PM",
+          "label": "Roasted almonds",
+          "amount": "0.05 mg"
+        }
+      ],
+      "topSources": [
+        {
+          "time": "8:15 AM",
+          "label": "Greek yogurt & whole eggs",
+          "amount": "0.7 mg"
+        },
+        {
+          "time": "1:15 PM",
+          "label": "Roasted almonds & spinach",
+          "amount": "0.4 mg"
+        }
+      ],
+      "trivia": "Key cofactor for mitochondrial energy production and antioxidant recycling."
+    },
+    {
+      "id": "vitamin-b3",
+      "name": "Vitamin B3",
+      "value": 13.5,
+      "goal": 16,
+      "unit": "mg",
+      "valueDisplay": "13.5 mg",
+      "goalDisplay": "/ 16 mg",
+      "remainingDisplay": "2.5 mg",
+      "goalPctLabel": "84% of daily goal",
+      "ringColor": "#B45309",
+      "accent": "fat",
+      "ariaLabel": "Vitamin B3 intake progress",
+      "upcomingSources": [
+        {
+          "time": "7:10 PM",
+          "label": "Roasted turkey slice",
+          "amount": "2.0 mg"
+        },
+        {
+          "time": "8:30 PM",
+          "label": "Roasted peanuts",
+          "amount": "0.5 mg"
+        }
+      ],
+      "topSources": [
+        {
+          "time": "12:45 PM",
+          "label": "Herb-roasted chicken breast",
+          "amount": "9.8 mg"
+        },
+        {
+          "time": "1:15 PM",
+          "label": "Wild salmon & brown rice",
+          "amount": "3.7 mg"
+        }
+      ],
+      "trivia": "Supports NAD+ synthesis, DNA repair, and lipid metabolism."
+    },
+    {
+      "id": "vitamin-b5",
+      "name": "Vitamin B5",
+      "value": 4.2,
+      "goal": 5,
+      "unit": "mg",
+      "valueDisplay": "4.2 mg",
+      "goalDisplay": "/ 5 mg",
+      "remainingDisplay": "0.8 mg",
+      "goalPctLabel": "84% of daily goal",
+      "ringColor": "#008366",
+      "accent": "tertiary",
+      "ariaLabel": "Vitamin B5 intake progress",
+      "upcomingSources": [
+        {
+          "time": "7:10 PM",
+          "label": "Steamed broccoli",
+          "amount": "0.5 mg"
+        },
+        {
+          "time": "8:30 PM",
+          "label": "Greek yogurt",
+          "amount": "0.3 mg"
+        }
+      ],
+      "topSources": [
+        {
+          "time": "8:15 AM",
+          "label": "Avocado & whole eggs",
+          "amount": "2.5 mg"
+        },
+        {
+          "time": "1:15 PM",
+          "label": "Chicken & sweet potato",
+          "amount": "1.7 mg"
+        }
+      ],
+      "trivia": "Precursor to coenzyme A for fatty acid and hormone synthesis."
+    },
+    {
+      "id": "vitamin-b6",
+      "name": "Vitamin B6",
+      "value": 1.4,
+      "goal": 1.7,
+      "unit": "mg",
+      "valueDisplay": "1.4 mg",
+      "goalDisplay": "/ 1.7 mg",
+      "remainingDisplay": "0.3 mg",
+      "goalPctLabel": "82% of daily goal",
+      "ringColor": "#0070EB",
+      "accent": "secondary",
+      "ariaLabel": "Vitamin B6 intake progress",
+      "upcomingSources": [
+        {
+          "time": "8:45 PM",
+          "label": "Half banana (evening)",
+          "amount": "0.2 mg"
+        },
+        {
+          "time": "8:45 PM",
+          "label": "Pistachios",
+          "amount": "0.1 mg"
+        }
+      ],
+      "topSources": [
+        {
+          "time": "12:45 PM",
+          "label": "Chicken breast & banana",
+          "amount": "0.9 mg"
+        },
+        {
+          "time": "1:15 PM",
+          "label": "Roasted sweet potato",
+          "amount": "0.5 mg"
+        }
+      ],
+      "trivia": "Supports neurotransmitter synthesis and amino acid metabolism."
+    },
+    {
+      "id": "vitamin-b7",
+      "name": "Vitamin B7",
+      "value": 25,
+      "goal": 30,
+      "unit": "mcg",
+      "valueDisplay": "25 mcg",
+      "goalDisplay": "/ 30 mcg",
+      "remainingDisplay": "5 mcg",
+      "goalPctLabel": "83% of daily goal",
+      "ringColor": "#15803D",
+      "accent": "success",
+      "ariaLabel": "Vitamin B7 intake progress",
+      "upcomingSources": [
+        {
+          "time": "8:45 PM",
+          "label": "Roasted almonds",
+          "amount": "3 mcg"
+        },
+        {
+          "time": "7:10 PM",
+          "label": "Sunflower seeds",
+          "amount": "2 mcg"
+        }
+      ],
+      "topSources": [
+        {
+          "time": "8:15 AM",
+          "label": "Whole eggs (2 cooked)",
+          "amount": "18 mcg"
+        },
+        {
+          "time": "1:15 PM",
+          "label": "Roasted almonds & sweet potato",
+          "amount": "7 mcg"
+        }
+      ],
+      "trivia": "Supports keratin structure, glucose metabolism, and fatty acid synthesis."
+    },
+    {
+      "id": "vitamin-b9",
+      "name": "Vitamin B9",
+      "value": 340,
+      "goal": 400,
+      "unit": "mcg",
+      "valueDisplay": "340 mcg",
+      "goalDisplay": "/ 400 mcg",
+      "remainingDisplay": "60 mcg",
+      "goalPctLabel": "85% of daily goal",
+      "ringColor": "#D92D4B",
+      "accent": "primary",
+      "ariaLabel": "Vitamin B9 intake progress",
+      "upcomingSources": [
+        {
+          "time": "7:10 PM",
+          "label": "Steamed asparagus",
+          "amount": "45 mcg"
+        },
+        {
+          "time": "7:10 PM",
+          "label": "Mixed dinner greens",
+          "amount": "15 mcg"
+        }
+      ],
+      "topSources": [
+        {
+          "time": "12:45 PM",
+          "label": "Lentil & quinoa salad",
+          "amount": "195 mcg"
+        },
+        {
+          "time": "1:15 PM",
+          "label": "Baby spinach & avocado",
+          "amount": "145 mcg"
+        }
+      ],
+      "trivia": "Essential for DNA synthesis, cell division, and methylation."
+    },
+    {
+      "id": "vitamin-b12",
+      "name": "Vitamin B12",
+      "value": 2.1,
+      "goal": 2.4,
+      "unit": "mcg",
+      "valueDisplay": "2.1 mcg",
+      "goalDisplay": "/ 2.4 mcg",
+      "remainingDisplay": "0.3 mcg",
+      "goalPctLabel": "88% of daily goal",
+      "ringColor": "#0070EB",
+      "accent": "secondary",
+      "ariaLabel": "Vitamin B12 intake progress",
+      "upcomingSources": [
+        {
+          "time": "8:30 PM",
+          "label": "Evening kefir glass",
+          "amount": "0.3 mcg"
+        },
+        {
+          "time": "7:10 PM",
+          "label": "Nutritional yeast",
+          "amount": "0.2 mcg"
+        }
+      ],
+      "topSources": [
+        {
+          "time": "8:15 AM",
+          "label": "Greek yogurt & whole eggs",
+          "amount": "1.3 mcg"
+        },
+        {
+          "time": "1:15 PM",
+          "label": "Herb-roasted chicken breast",
+          "amount": "0.8 mcg"
+        }
+      ],
+      "trivia": "Supports red blood cell formation and nervous system health."
+    },
+    {
+      "id": "vitamin-c",
+      "name": "Vitamin C",
+      "value": 78,
+      "goal": 90,
+      "unit": "mg",
+      "valueDisplay": "78 mg",
+      "goalDisplay": "/ 90 mg",
+      "remainingDisplay": "12 mg",
+      "goalPctLabel": "87% of daily goal",
+      "ringColor": "#15803D",
+      "accent": "success",
+      "ariaLabel": "Vitamin C intake progress",
+      "upcomingSources": [
+        {
+          "time": "8:45 PM",
+          "label": "Kiwi or fresh berries",
+          "amount": "12 mg"
+        },
+        {
+          "time": "7:30 PM",
+          "label": "Lemon in warm water",
+          "amount": "4 mg"
+        }
+      ],
+      "topSources": [
+        {
+          "time": "8:30 AM",
+          "label": "Red bell pepper & greens",
+          "amount": "48 mg"
+        },
+        {
+          "time": "4:00 PM",
+          "label": "Fresh berries & lemon water",
+          "amount": "30 mg"
+        }
+      ],
+      "trivia": "Supports collagen synthesis, iron absorption, and immune recovery."
+    },
+    {
+      "id": "vitamin-d",
+      "name": "Vitamin D",
+      "value": 1500,
+      "goal": 2000,
+      "unit": "",
+      "valueDisplay": "1,500",
+      "goalDisplay": "/ 2,000 IU",
+      "remainingDisplay": "500 IU",
+      "goalPctLabel": "75% of daily goal",
+      "ringColor": "#B45309",
+      "accent": "fat",
+      "ariaLabel": "Vitamin D intake progress",
+      "upcomingSources": [
+        {
+          "time": "8:30 PM",
+          "label": "Fortified almond milk",
+          "amount": "100 IU"
+        },
+        {
+          "time": "9:00 AM",
+          "label": "Morning D3 + sun",
+          "amount": "0 IU"
+        }
+      ],
+      "topSources": [
+        {
+          "time": "8:15 AM",
+          "label": "Morning D3 + K2 softgel",
+          "amount": "1,000 IU"
+        },
+        {
+          "time": "8:45 AM",
+          "label": "Wild salmon fillet & eggs",
+          "amount": "500 IU"
+        }
+      ],
+      "trivia": "Best absorbed alongside a meal containing dietary fat."
+    },
+    {
+      "id": "vitamin-e",
+      "name": "Vitamin E",
+      "value": 12.5,
+      "goal": 15,
+      "unit": "mg",
+      "valueDisplay": "12.5 mg",
+      "goalDisplay": "/ 15 mg",
+      "remainingDisplay": "2.5 mg",
+      "goalPctLabel": "83% of daily goal",
+      "ringColor": "#008366",
+      "accent": "tertiary",
+      "ariaLabel": "Vitamin E intake progress",
+      "upcomingSources": [
+        {
+          "time": "8:45 PM",
+          "label": "Roasted almonds (10 g)",
+          "amount": "2.5 mg"
+        },
+        {
+          "time": "7:10 PM",
+          "label": "Sunflower seeds",
+          "amount": "1.5 mg"
+        }
+      ],
+      "topSources": [
+        {
+          "time": "3:30 PM",
+          "label": "Roasted almonds & sunflower seeds",
+          "amount": "8.5 mg"
+        },
+        {
+          "time": "4:00 PM",
+          "label": "Avocado & olive oil",
+          "amount": "4.0 mg"
+        }
+      ],
+      "trivia": "Fat-soluble antioxidant protecting cell membranes from oxidative stress."
+    },
+    {
+      "id": "vitamin-k",
+      "name": "Vitamin K",
+      "value": 98,
+      "goal": 120,
+      "unit": "mcg",
+      "valueDisplay": "98 mcg",
+      "goalDisplay": "/ 120 mcg",
+      "remainingDisplay": "22 mcg",
+      "goalPctLabel": "82% of daily goal",
+      "ringColor": "#15803D",
+      "accent": "success",
+      "ariaLabel": "Vitamin K intake progress",
+      "upcomingSources": [
+        {
+          "time": "7:10 PM",
+          "label": "Mixed dinner greens",
+          "amount": "22 mcg"
+        },
+        {
+          "time": "7:10 PM",
+          "label": "Steamed broccoli",
+          "amount": "18 mcg"
+        }
+      ],
+      "topSources": [
+        {
+          "time": "12:45 PM",
+          "label": "Baby spinach & broccoli",
+          "amount": "68 mcg"
+        },
+        {
+          "time": "8:45 AM",
+          "label": "Morning D3 + K2 softgel",
+          "amount": "30 mcg"
+        }
+      ],
+      "trivia": "Essential for blood clotting factors and directing calcium to bone."
+    }
+  ],
+  "minerals": [
+    {
+      "id": "calcium",
+      "name": "Calcium",
+      "value": 820,
+      "goal": 1000,
+      "unit": "mg",
+      "valueDisplay": "820 mg",
+      "goalDisplay": "/ 1,000 mg",
+      "remainingDisplay": "180 mg",
+      "goalPctLabel": "82% of daily goal",
+      "ringColor": "#15803D",
+      "accent": "success",
+      "ariaLabel": "Calcium intake progress",
+      "upcomingSources": [
+        {
+          "time": "8:30 PM",
+          "label": "Evening kefir glass",
+          "amount": "150 mg"
+        },
+        {
+          "time": "9:15 PM",
+          "label": "Chia seeds",
+          "amount": "30 mg"
+        }
+      ],
+      "topSources": [
+        {
+          "time": "8:15 AM",
+          "label": "Greek yogurt & fortified oat milk",
+          "amount": "540 mg"
+        },
+        {
+          "time": "4:00 PM",
+          "label": "Chia seeds & steamed greens",
+          "amount": "280 mg"
+        }
+      ],
+      "trivia": "Pairs with Vitamin D and K2 for optimal bone mineralization."
+    },
+    {
+      "id": "phosphorus",
+      "name": "Phosphorus",
+      "value": 580,
+      "goal": 700,
+      "unit": "mg",
+      "valueDisplay": "580 mg",
+      "goalDisplay": "/ 700 mg",
+      "remainingDisplay": "120 mg",
+      "goalPctLabel": "83% of daily goal",
+      "ringColor": "#0070EB",
+      "accent": "secondary",
+      "ariaLabel": "Phosphorus intake progress",
+      "upcomingSources": [
+        {
+          "time": "8:30 PM",
+          "label": "Cottage cheese",
+          "amount": "95 mg"
+        },
+        {
+          "time": "8:45 PM",
+          "label": "Pumpkin seeds",
+          "amount": "25 mg"
+        }
+      ],
+      "topSources": [
+        {
+          "time": "8:15 AM",
+          "label": "Herb-roasted chicken & Greek yogurt",
+          "amount": "360 mg"
+        },
+        {
+          "time": "8:45 AM",
+          "label": "Oats & pumpkin seeds",
+          "amount": "220 mg"
+        }
+      ],
+      "trivia": "Key component of ATP cellular energy and bone mineral structure."
+    },
+    {
+      "id": "potassium",
+      "name": "Potassium",
+      "value": 2850,
+      "goal": 3400,
+      "unit": "mg",
+      "valueDisplay": "2,850 mg",
+      "goalDisplay": "/ 3,400 mg",
+      "remainingDisplay": "550 mg",
+      "goalPctLabel": "84% of daily goal",
+      "ringColor": "#008366",
+      "accent": "tertiary",
+      "ariaLabel": "Potassium intake progress",
+      "upcomingSources": [
+        {
+          "time": "7:10 PM",
+          "label": "Baked sweet potato",
+          "amount": "400 mg"
+        },
+        {
+          "time": "8:30 PM",
+          "label": "Coconut water",
+          "amount": "150 mg"
+        }
+      ],
+      "topSources": [
+        {
+          "time": "12:45 PM",
+          "label": "Sweet potato & avocado",
+          "amount": "1,540 mg"
+        },
+        {
+          "time": "1:15 PM",
+          "label": "Banana & baby spinach",
+          "amount": "1,310 mg"
+        }
+      ],
+      "trivia": "Balances sodium to support healthy blood pressure and muscle contraction."
+    },
+    {
+      "id": "sodium",
+      "name": "Sodium",
+      "value": 1650,
+      "goal": 2300,
+      "unit": "mg",
+      "valueDisplay": "1,650 mg",
+      "goalDisplay": "/ 2,300 mg",
+      "remainingDisplay": "650 mg",
+      "goalPctLabel": "72% of daily cap",
+      "ringColor": "#B45309",
+      "accent": "fat",
+      "ariaLabel": "Sodium intake progress",
+      "upcomingSources": [
+        {
+          "time": "7:10 PM",
+          "label": "Lightly salted dinner",
+          "amount": "320 mg"
+        },
+        {
+          "time": "9:00 PM",
+          "label": "Electrolyte pinch",
+          "amount": "150 mg"
+        }
+      ],
+      "topSources": [
+        {
+          "time": "12:45 PM",
+          "label": "Turkey avocado wrap & feta",
+          "amount": "920 mg"
+        },
+        {
+          "time": "1:15 PM",
+          "label": "Herb-roasted chicken seasoning",
+          "amount": "730 mg"
+        }
+      ],
+      "trivia": "Primary extracellular electrolyte regulating fluid balance and nerve signaling."
+    },
+    {
+      "id": "magnesium",
+      "name": "Magnesium",
+      "value": 340,
+      "goal": 400,
+      "unit": "mg",
+      "valueDisplay": "340 mg",
+      "goalDisplay": "/ 400 mg",
+      "remainingDisplay": "60 mg",
+      "goalPctLabel": "85% of daily goal",
+      "ringColor": "#008366",
+      "accent": "tertiary",
+      "ariaLabel": "Magnesium intake progress",
+      "upcomingSources": [
+        {
+          "time": "8:00 PM",
+          "label": "Magnesium glycinate",
+          "amount": "60 mg"
+        },
+        {
+          "time": "8:45 PM",
+          "label": "Pumpkin seeds",
+          "amount": "20 mg"
+        }
+      ],
+      "topSources": [
+        {
+          "time": "3:30 PM",
+          "label": "Roasted almonds & chia seeds",
+          "amount": "190 mg"
+        },
+        {
+          "time": "1:15 PM",
+          "label": "Spinach & quinoa",
+          "amount": "150 mg"
+        }
+      ],
+      "trivia": "Evening magnesium glycinate supplement is scheduled at 8:00 PM."
+    },
+    {
+      "id": "chloride",
+      "name": "Chloride",
+      "value": 1850,
+      "goal": 2300,
+      "unit": "mg",
+      "valueDisplay": "1,850 mg",
+      "goalDisplay": "/ 2,300 mg",
+      "remainingDisplay": "450 mg",
+      "goalPctLabel": "80% of daily goal",
+      "ringColor": "#0070EB",
+      "accent": "secondary",
+      "ariaLabel": "Chloride intake progress",
+      "upcomingSources": [
+        {
+          "time": "7:10 PM",
+          "label": "Lightly salted dinner",
+          "amount": "380 mg"
+        },
+        {
+          "time": "8:30 PM",
+          "label": "Mineral water",
+          "amount": "70 mg"
+        }
+      ],
+      "topSources": [
+        {
+          "time": "12:45 PM",
+          "label": "Sea salt & roasted chicken",
+          "amount": "1,250 mg"
+        },
+        {
+          "time": "1:00 PM",
+          "label": "Celery & tomato salad",
+          "amount": "600 mg"
+        }
+      ],
+      "trivia": "Supports stomach acid (HCl) production and electrolyte osmotic balance."
+    },
+    {
+      "id": "sulfur",
+      "name": "Sulfur",
+      "value": 720,
+      "goal": 850,
+      "unit": "mg",
+      "valueDisplay": "720 mg",
+      "goalDisplay": "/ 850 mg",
+      "remainingDisplay": "130 mg",
+      "goalPctLabel": "85% of daily goal",
+      "ringColor": "#B45309",
+      "accent": "fat",
+      "ariaLabel": "Sulfur intake progress",
+      "upcomingSources": [
+        {
+          "time": "7:10 PM",
+          "label": "Garlic & broccoli",
+          "amount": "90 mg"
+        },
+        {
+          "time": "8:30 PM",
+          "label": "Cottage cheese",
+          "amount": "40 mg"
+        }
+      ],
+      "topSources": [
+        {
+          "time": "8:15 AM",
+          "label": "Whole eggs & chicken breast",
+          "amount": "490 mg"
+        },
+        {
+          "time": "1:15 PM",
+          "label": "Garlic, broccoli & lentils",
+          "amount": "230 mg"
+        }
+      ],
+      "trivia": "Essential for methionine/cysteine amino acids, glutathione, and connective tissue."
+    },
+    {
+      "id": "iron",
+      "name": "Iron",
+      "value": 14.2,
+      "goal": 18,
+      "unit": "mg",
+      "valueDisplay": "14.2 mg",
+      "goalDisplay": "/ 18 mg",
+      "remainingDisplay": "3.8 mg",
+      "goalPctLabel": "79% of daily goal",
+      "ringColor": "#D92D4B",
+      "accent": "primary",
+      "ariaLabel": "Iron intake progress",
+      "upcomingSources": [
+        {
+          "time": "8:45 PM",
+          "label": "Pumpkin seeds (evening)",
+          "amount": "2.5 mg"
+        },
+        {
+          "time": "8:45 PM",
+          "label": "Dark chocolate square",
+          "amount": "1.3 mg"
+        }
+      ],
+      "topSources": [
+        {
+          "time": "12:45 PM",
+          "label": "Lentil & quinoa salad",
+          "amount": "7.8 mg"
+        },
+        {
+          "time": "1:15 PM",
+          "label": "Spinach & pumpkin seeds",
+          "amount": "6.4 mg"
+        }
+      ],
+      "trivia": "Vitamin C in your dinner greens boosts non-heme iron absorption."
+    },
+    {
+      "id": "zinc",
+      "name": "Zinc",
+      "value": 9.5,
+      "goal": 11,
+      "unit": "mg",
+      "valueDisplay": "9.5 mg",
+      "goalDisplay": "/ 11 mg",
+      "remainingDisplay": "1.5 mg",
+      "goalPctLabel": "86% of daily goal",
+      "ringColor": "#0070EB",
+      "accent": "secondary",
+      "ariaLabel": "Zinc intake progress",
+      "upcomingSources": [
+        {
+          "time": "8:45 PM",
+          "label": "Pumpkin seeds (evening)",
+          "amount": "1.2 mg"
+        },
+        {
+          "time": "8:45 PM",
+          "label": "Roasted cashews",
+          "amount": "0.4 mg"
+        }
+      ],
+      "topSources": [
+        {
+          "time": "8:15 AM",
+          "label": "Pumpkin seeds & oats",
+          "amount": "5.2 mg"
+        },
+        {
+          "time": "1:15 PM",
+          "label": "Herb-roasted chicken breast",
+          "amount": "4.3 mg"
+        }
+      ],
+      "trivia": "Supports immune function, protein synthesis, and tissue repair."
+    },
+    {
+      "id": "manganese",
+      "name": "Manganese",
+      "value": 1.9,
+      "goal": 2.3,
+      "unit": "mg",
+      "valueDisplay": "1.9 mg",
+      "goalDisplay": "/ 2.3 mg",
+      "remainingDisplay": "0.4 mg",
+      "goalPctLabel": "83% of daily goal",
+      "ringColor": "#15803D",
+      "accent": "success",
+      "ariaLabel": "Manganese intake progress",
+      "upcomingSources": [
+        {
+          "time": "8:45 PM",
+          "label": "Pineapple chunks",
+          "amount": "0.3 mg"
+        },
+        {
+          "time": "8:45 PM",
+          "label": "Roasted almonds",
+          "amount": "0.1 mg"
+        }
+      ],
+      "topSources": [
+        {
+          "time": "8:15 AM",
+          "label": "Rolled oats & chia seeds",
+          "amount": "1.2 mg"
+        },
+        {
+          "time": "1:15 PM",
+          "label": "Baby spinach & pineapple",
+          "amount": "0.7 mg"
+        }
+      ],
+      "trivia": "Cofactor for mitochondrial antioxidant defense and bone formation."
+    },
+    {
+      "id": "copper",
+      "name": "Copper",
+      "value": 0.78,
+      "goal": 0.9,
+      "unit": "mg",
+      "valueDisplay": "0.78 mg",
+      "goalDisplay": "/ 0.9 mg",
+      "remainingDisplay": "0.12 mg",
+      "goalPctLabel": "87% of daily goal",
+      "ringColor": "#B45309",
+      "accent": "fat",
+      "ariaLabel": "Copper intake progress",
+      "upcomingSources": [
+        {
+          "time": "8:45 PM",
+          "label": "Dark chocolate square",
+          "amount": "0.09 mg"
+        },
+        {
+          "time": "8:45 PM",
+          "label": "Roasted almonds",
+          "amount": "0.03 mg"
+        }
+      ],
+      "topSources": [
+        {
+          "time": "8:30 AM",
+          "label": "Cashews & dark chocolate",
+          "amount": "0.48 mg"
+        },
+        {
+          "time": "1:15 PM",
+          "label": "Lentils & quinoa",
+          "amount": "0.30 mg"
+        }
+      ],
+      "trivia": "Works alongside iron for red blood cell formation and connective tissue."
+    },
+    {
+      "id": "iodine",
+      "name": "Iodine",
+      "value": 125,
+      "goal": 150,
+      "unit": "mcg",
+      "valueDisplay": "125 mcg",
+      "goalDisplay": "/ 150 mcg",
+      "remainingDisplay": "25 mcg",
+      "goalPctLabel": "83% of daily goal",
+      "ringColor": "#0070EB",
+      "accent": "secondary",
+      "ariaLabel": "Iodine intake progress",
+      "upcomingSources": [
+        {
+          "time": "8:30 PM",
+          "label": "Evening kefir glass",
+          "amount": "20 mcg"
+        },
+        {
+          "time": "7:10 PM",
+          "label": "Iodized salt pinch",
+          "amount": "5 mcg"
+        }
+      ],
+      "topSources": [
+        {
+          "time": "8:15 AM",
+          "label": "Greek yogurt & whole eggs",
+          "amount": "85 mcg"
+        },
+        {
+          "time": "1:00 PM",
+          "label": "Iodized sea salt & cod",
+          "amount": "40 mcg"
+        }
+      ],
+      "trivia": "Required for thyroid hormone synthesis and metabolic rate regulation."
+    },
+    {
+      "id": "selenium",
+      "name": "Selenium",
+      "value": 48,
+      "goal": 55,
+      "unit": "mcg",
+      "valueDisplay": "48 mcg",
+      "goalDisplay": "/ 55 mcg",
+      "remainingDisplay": "7 mcg",
+      "goalPctLabel": "87% of daily goal",
+      "ringColor": "#008366",
+      "accent": "tertiary",
+      "ariaLabel": "Selenium intake progress",
+      "upcomingSources": [
+        {
+          "time": "8:45 PM",
+          "label": "Brazil nut (half)",
+          "amount": "7 mcg"
+        },
+        {
+          "time": "8:30 PM",
+          "label": "Cottage cheese",
+          "amount": "5 mcg"
+        }
+      ],
+      "topSources": [
+        {
+          "time": "8:15 AM",
+          "label": "Whole eggs & chicken breast",
+          "amount": "34 mcg"
+        },
+        {
+          "time": "8:45 AM",
+          "label": "Rolled oats & brown rice",
+          "amount": "14 mcg"
+        }
+      ],
+      "trivia": "Supports selenoprotein antioxidant enzymes and thyroid hormone conversion."
+    },
+    {
+      "id": "molybdenum",
+      "name": "Molybdenum",
+      "value": 38,
+      "goal": 45,
+      "unit": "mcg",
+      "valueDisplay": "38 mcg",
+      "goalDisplay": "/ 45 mcg",
+      "remainingDisplay": "7 mcg",
+      "goalPctLabel": "84% of daily goal",
+      "ringColor": "#008366",
+      "accent": "tertiary",
+      "ariaLabel": "Molybdenum intake progress",
+      "upcomingSources": [
+        {
+          "time": "7:10 PM",
+          "label": "Edamame side",
+          "amount": "5 mcg"
+        },
+        {
+          "time": "8:45 PM",
+          "label": "Roasted almonds",
+          "amount": "2 mcg"
+        }
+      ],
+      "topSources": [
+        {
+          "time": "12:45 PM",
+          "label": "Lentil & quinoa salad",
+          "amount": "26 mcg"
+        },
+        {
+          "time": "8:45 AM",
+          "label": "Rolled oats & Greek yogurt",
+          "amount": "12 mcg"
+        }
+      ],
+      "trivia": "Essential cofactor for sulfite oxidase and purine metabolism enzymes."
+    },
+    {
+      "id": "chromium",
+      "name": "Chromium",
+      "value": 29,
+      "goal": 35,
+      "unit": "mcg",
+      "valueDisplay": "29 mcg",
+      "goalDisplay": "/ 35 mcg",
+      "remainingDisplay": "6 mcg",
+      "goalPctLabel": "83% of daily goal",
+      "ringColor": "#D92D4B",
+      "accent": "primary",
+      "ariaLabel": "Chromium intake progress",
+      "upcomingSources": [
+        {
+          "time": "7:10 PM",
+          "label": "Steamed broccoli",
+          "amount": "4 mcg"
+        },
+        {
+          "time": "8:45 PM",
+          "label": "Apple slices",
+          "amount": "2 mcg"
+        }
+      ],
+      "topSources": [
+        {
+          "time": "12:45 PM",
+          "label": "Steamed broccoli & whole grain wrap",
+          "amount": "18 mcg"
+        },
+        {
+          "time": "8:45 AM",
+          "label": "Turkey breast & oats",
+          "amount": "11 mcg"
+        }
+      ],
+      "trivia": "Potentiates insulin action for steady post-meal glucose uptake."
+    },
+    {
+      "id": "fluoride",
+      "name": "Fluoride",
+      "value": 3.1,
+      "goal": 4.0,
+      "unit": "mg",
+      "valueDisplay": "3.1 mg",
+      "goalDisplay": "/ 4.0 mg",
+      "remainingDisplay": "0.9 mg",
+      "goalPctLabel": "78% of daily goal",
+      "ringColor": "#15803D",
+      "accent": "success",
+      "ariaLabel": "Fluoride intake progress",
+      "upcomingSources": [
+        {
+          "time": "6:30 PM",
+          "label": "Evening hydration target",
+          "amount": "0.5 mg"
+        },
+        {
+          "time": "7:30 PM",
+          "label": "Brewed herbal tea",
+          "amount": "0.4 mg"
+        }
+      ],
+      "topSources": [
+        {
+          "time": "8:30 AM",
+          "label": "Filtered municipal water (2.1 L)",
+          "amount": "1.9 mg"
+        },
+        {
+          "time": "1:00 PM",
+          "label": "Brewed green tea & oatmeal",
+          "amount": "1.2 mg"
+        }
+      ],
+      "trivia": "Strengthens dental enamel remineralization and bone matrix."
+    }
+  ]
+}
